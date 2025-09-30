@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Thought Canvas</string>
+    <string name="app_description">AI-powered note-taking with Gemini integration</string>
+    <string name="developer_name">Factory</string>
+    
+    <!-- Feature descriptions for Play Store -->
+    <string name="feature_ai_polish">Transform raw thoughts into polished notes</string>
+    <string name="feature_version_history">Track note evolution with version history</string>
+    <string name="feature_background_refresh">Automatic AI enhancement in background</string>
+    <string name="feature_smart_tags">AI-suggested tags for better organization</string>
+</resources>
