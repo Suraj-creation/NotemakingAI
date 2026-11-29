@@ -1,107 +1,25 @@
-# Thought Canvas 🎨
+<p align="center">
+  <img src="docs/readme/project-mark.svg" alt="Thought Canvas for Android project mark" width="112">
+</p>
 
-An AI-powered note-taking Android app that transforms your raw thoughts into polished, structured content using Google's Gemini AI.
+<h1 align="center">Thought Canvas for Android</h1>
 
-## ✨ Features
+<p align="center"><strong>Keep the original thought beside each AI revision so the writer can see exactly what changed.</strong></p>
 
-- **Dual Content Model**: Maintain both raw thoughts and AI-polished versions
-- **Smart AI Enhancement**: Gemini AI transforms messy notes into structured content
-- **Version History**: Track all changes with human vs AI attribution
-- **Background Sync**: Automatic note enhancement every 12 hours
-- **Smart Tagging**: AI-suggested tags for better organization
-- **Action Items**: Automatic extraction of actionable tasks
-- **Offline First**: Full functionality without internet connection
+A native Kotlin and Jetpack Compose prototype that stores original notes, AI suggestions, and note versions separately. Room handles local persistence. A Gemini integration supplies suggestions and WorkManager schedules background refresh.
 
-## 🏗️ Architecture
+## Read the Android implementation
 
-Built with modern Android development practices:
+The [domain repository](app/src/main/java/com/factory/geminithoughtnotes/domain/repository/NoteRepository.kt) defines the note operations. The [view model](app/src/main/java/com/factory/geminithoughtnotes/ui/NoteViewModel.kt) drives the list and editor, and [Room](app/src/main/java/com/factory/geminithoughtnotes/data/local/AppDatabase.kt) stores notes and their history.
 
-- **Clean Architecture** with clear separation of concerns
-- **MVVM Pattern** with StateFlow for reactive UI
-- **Jetpack Compose** for modern, declarative UI
-- **Room Database** for local persistence
-- **Retrofit** for API communication
-- **WorkManager** for background processing
+## Build a local development copy
 
-## 🛠️ Tech Stack
+Open the repository in Android Studio and sync the Gradle project. [The app build configuration](app/build.gradle.kts) reads `GEMINI_API_KEY` from a local, untracked `local.properties` file. Use a restricted development key and keep release readiness tied to the [release checklist](RELEASE_CHECKLIST.md).
 
-- **Language**: Kotlin
-- **UI**: Jetpack Compose + Material Design 3
-- **Database**: Room (SQLite)
-- **Networking**: Retrofit + Moshi
-- **Background**: WorkManager
-- **Navigation**: Navigation Compose
-- **AI Integration**: Google Gemini API
+## Author
 
-## 📱 Screenshots
+[Suraj Kumar](https://github.com/Suraj-creation) maintains the Android app repository. See [the license](LICENSE) and the original Android and Google library attributions.
 
-[Add screenshots here]
+## License
 
-## 🚀 Getting Started
-
-### Prerequisites
-- Android Studio Hedgehog or newer
-- Android SDK 26+ (target SDK 34)
-- Google Gemini API key
-
-### Setup
-1. Clone the repository
-```bash
-git clone https://github.com/YOUR_USERNAME/GeminiThoughtNotes.git
-cd GeminiThoughtNotes
-```
-
-2. Add your Gemini API key to `local.properties`:
-```properties
-GEMINI_API_KEY=your_api_key_here
-```
-
-3. Build and run:
-```bash
-./gradlew assembleDebug
-```
-
-## 🏗️ Project Structure
-
-```
-app/src/main/java/com/factory/geminithoughtnotes/
-├── domain/              # Business logic & entities
-│   ├── model/          # Core data models
-│   └── repository/     # Repository interfaces
-├── data/               # Data layer implementation
-│   ├── local/         # Room database
-│   ├── remote/        # Gemini API integration
-│   └── repository/    # Repository implementations
-├── ui/                # Presentation layer
-│   ├── screens/       # Compose screens
-│   ├── components/    # Reusable UI components
-│   ├── navigation/    # Navigation setup
-│   └── theme/         # Material Design theme
-└── work/              # Background processing
-```
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- Google Gemini AI for content enhancement
-- Jetpack Compose team for the amazing UI toolkit
-- Android community for continuous inspiration
-
-## 📞 Support
-
-If you have any questions or issues, please open an issue on GitHub.
-
----
-
-Made with ❤️ by [Your Name]
+See the [repository license](LICENSE).
