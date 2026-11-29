@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="Thought Canvas for Android project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Open notebook showing an original thought beside an AI revision" width="220">
 </p>
 
 <h1 align="center">Thought Canvas for Android</h1>
